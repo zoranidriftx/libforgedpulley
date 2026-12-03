@@ -29,20 +29,40 @@ void absolute_diff() {
     (void)diff;
 }
 
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
 extern "C" int serene_ripple();
-extern "C" void vivid_willow();
-extern "C" void clever_thorn();
-extern "C" void ivory_boulder();
-extern "C" void brisk_bridge();
+extern "C" void golden_delta();
+extern "C" void golden_canyon();
 
 int main() {
     bit_flip();
     gcd_triple();
     sum_pair();
     absolute_diff();
-    vivid_willow();
-    clever_thorn();
-    ivory_boulder();
-    brisk_bridge();
+    vector_reverse();
+    vector_max();
+    golden_delta();
+    golden_canyon();
     return serene_ripple();
 }
